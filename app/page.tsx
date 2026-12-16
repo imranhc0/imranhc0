@@ -73,7 +73,7 @@ export default function Home() {
     ["Role", `${profile.currentTitle}, ${profile.company}`],
     ["Experience", `${tenure(profile.careerStart)}, promoted twice`],
     ["Focus", "Microservices, event-driven systems, security SaaS"],
-    ["Availability", "Relocation to Europe, or remote with CET overlap"],
+    ["Availability", "Open to relocation"],
   ];
 
   return (
@@ -287,7 +287,7 @@ export default function Home() {
           <div className="lg:col-span-8">
             <p className="t-meta text-on-accent/75">07 · Contact</p>
             <h2 id="contact-title" className="t-page mt-4">
-              Hiring in Europe?
+              Hiring?
               <br />
               Let&rsquo;s talk.
             </h2>

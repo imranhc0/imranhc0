@@ -9,6 +9,6 @@ export default function Image() {
   return renderOgImage({
     kicker: `${profile.currentTitle} · ${profile.utcOffset}`,
     title: profile.name,
-    footer: "Microservices, event-driven systems, security SaaS. Open to roles in Europe.",
+    footer: "Microservices, event-driven systems, security SaaS. Open to relocation.",
   });
 }

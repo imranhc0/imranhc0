@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://imranhc0.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=3D5AFE&center=true&vCenter=true&width=720&lines=Full-Stack+Engineer+and+Team+Lead;Building+cybersecurity+SaaS+at+Pipeline+Co.;Node.js+%C2%B7+Python+%C2%B7+TypeScript+%C2%B7+React+%C2%B7+Kafka;Open+to+roles+in+Europe%3A+relocation+or+remote" alt="Full-Stack Engineer and Team Lead. Building cybersecurity SaaS at Pipeline Co. Open to roles in Europe." />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=3D5AFE&center=true&vCenter=true&width=720&lines=Full-Stack+Engineer+and+Team+Lead;Building+cybersecurity+SaaS+at+Pipeline+Co.;Node.js+%C2%B7+Python+%C2%B7+TypeScript+%C2%B7+React+%C2%B7+Kafka;Open+to+relocation" alt="Full-Stack Engineer and Team Lead. Building cybersecurity SaaS at Pipeline Co. Open to relocation." />
   </a>
 </p>
 
@@ -14,8 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open_to-Roles_in_Europe-2EA44F?style=flat-square" alt="Open to roles in Europe" />
-  <img src="https://img.shields.io/badge/Relocation-or_remote-2EA44F?style=flat-square" alt="Relocation or remote" />
+  <img src="https://img.shields.io/badge/Open_to-Relocation-2EA44F?style=flat-square" alt="Open to relocation" />
   <img src="https://img.shields.io/badge/Based_in-Dhaka_(UTC%2B6)-57606A?style=flat-square" alt="Based in Dhaka (UTC+6)" />
   <img src="https://img.shields.io/badge/Experience-3.5%2B_years-57606A?style=flat-square" alt="3.5+ years of experience" />
 </p>
@@ -28,8 +27,8 @@ I build the backend of security products and the interfaces on top of them, and 
 - 🚀 **3.5+ years in production**, promoted twice in three years
 - 🛡️ Building **DNS security** and **attack-surface** platforms: [ThreatIDR](https://www.ppln.co/threatidr) and [RiskSensor](https://www.ppln.co/risksensor)
 - ⚙️ API-first microservices, event-driven systems and real-time data with Node.js, Python, Kafka and WebSockets
-- 🌍 Based in Dhaka (UTC+6), **open to roles in Europe** with relocation or remote work (CET overlap)
-- 🎓 BSc in Computer Science and Engineering (final year) · Diploma in Computer Science Technology
+- 🌍 Based in Dhaka (UTC+6), **open to relocation**
+- 🎓 Diploma in Computer Science Technology
 - 🗣️ English · Bengali (native)
 
 ## 📈 Career
@@ -95,6 +94,6 @@ I build the backend of security products and the interfaces on top of them, and 
 
 ## 📫 Let's talk
 
-Hiring in Europe? Email **[imranhosein.cse@gmail.com](mailto:imranhosein.cse@gmail.com)**, message me on [LinkedIn](https://www.linkedin.com/in/imranhc0/), or [download my CV](https://imranhc0.vercel.app/resume.pdf).
+Hiring? Email **[imranhosein.cse@gmail.com](mailto:imranhosein.cse@gmail.com)**, message me on [LinkedIn](https://www.linkedin.com/in/imranhc0/), or [download my CV](https://imranhc0.vercel.app/resume.pdf).
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C4DFF,100:1B3CE3&height=110&section=footer" width="100%" alt="" />

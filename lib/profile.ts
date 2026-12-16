@@ -10,11 +10,11 @@ export const profile = {
   headline:
     "Full-stack engineer and team lead building cybersecurity SaaS: API-first microservices in Python and Node.js, real-time pipelines on Kafka and WebSockets, and the React and Next.js interfaces on top.",
   description:
-    "Full-stack engineer and team lead building cybersecurity SaaS: microservices, event-driven systems and real-time threat intelligence. Open to roles in Europe.",
+    "Full-stack engineer and team lead building cybersecurity SaaS: microservices, event-driven systems and real-time threat intelligence. Open to relocation.",
   location: "Dhaka, Bangladesh",
   timezone: "Asia/Dhaka",
   utcOffset: "UTC+6",
-  availability: "Open to relocating to Europe or working remotely with CET overlap.",
+  availability: "Open to relocation.",
   email: "imranhosein.cse@gmail.com",
   github: "https://github.com/imranhc0",
   githubHandle: "imranhc0",
@@ -200,11 +200,6 @@ export const stack: { layer: string; items: string[] }[] = [
 ];
 
 export const education = [
-  {
-    program: "BSc in Computer Science and Engineering",
-    institution: "East Delta University",
-    period: "Final year",
-  },
   {
     program: "Diploma in Computer Science Technology",
     institution: "Patuakhali Polytechnic Institute",
