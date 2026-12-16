@@ -17,6 +17,7 @@
   <img src="https://img.shields.io/badge/Open_to-Relocation-2EA44F?style=flat-square" alt="Open to relocation" />
   <img src="https://img.shields.io/badge/Based_in-Dhaka_(UTC%2B6)-57606A?style=flat-square" alt="Based in Dhaka (UTC+6)" />
   <img src="https://img.shields.io/badge/Experience-3.5%2B_years-57606A?style=flat-square" alt="3.5+ years of experience" />
+  <a href="https://www.credly.com/badges/bde85676-6766-410d-9003-a8a481dfea8e/public_url"><img src="https://img.shields.io/badge/AWS_Certified-Solutions_Architect_Associate-57606A?style=flat-square" alt="AWS Certified Solutions Architect Associate" /></a>
 </p>
 
 ## 👋 About me
@@ -29,6 +30,7 @@ I build the backend of security products and the interfaces on top of them, and 
 - ⚙️ API-first microservices, event-driven systems and real-time data with Node.js, Python, Kafka and WebSockets
 - 🌍 Based in Dhaka (UTC+6), **open to relocation**
 - 🎓 Diploma in Computer Science Technology
+- ☁️ **AWS Certified Solutions Architect – Associate** (December 2026) · [verify on Credly](https://www.credly.com/badges/bde85676-6766-410d-9003-a8a481dfea8e/public_url)
 - 🗣️ English · Bengali (native)
 
 ## 📈 Career

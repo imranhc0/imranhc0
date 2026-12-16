@@ -207,6 +207,15 @@ export const education = [
   },
 ];
 
+export const certifications = [
+  {
+    name: "AWS Certified Solutions Architect – Associate",
+    issuer: "Amazon Web Services",
+    period: "Dec 2026",
+    url: "https://www.credly.com/badges/bde85676-6766-410d-9003-a8a481dfea8e/public_url",
+  },
+];
+
 export const languages = "English, Bengali (native)";
 
 export const offTheClock = "Competitive programming, cricket, football and novels.";
