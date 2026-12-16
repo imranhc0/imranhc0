@@ -9,6 +9,7 @@ import { getPosts, getProjects } from "@/lib/content";
 import { formatRange, pad } from "@/lib/format";
 import { pageMetadata, personId, websiteId } from "@/lib/metadata";
 import {
+  certifications,
   education,
   experience,
   hasResume,
@@ -56,6 +57,13 @@ const structuredData = {
       worksFor: { "@type": "Organization", name: profile.company },
       address: { "@type": "PostalAddress", addressLocality: "Dhaka", addressCountry: "BD" },
       alumniOf: education.map((item) => ({ "@type": "EducationalOrganization", name: item.institution })),
+      hasCredential: certifications.map((item) => ({
+        "@type": "EducationalOccupationalCredential",
+        name: item.name,
+        credentialCategory: "certification",
+        url: item.url,
+        recognizedBy: { "@type": "Organization", name: item.issuer },
+      })),
       knowsLanguage: ["en", "bn"],
       knowsAbout: stack.flatMap((group) => group.items).slice(0, 30),
       sameAs: [profile.github, profile.linkedin],
@@ -254,7 +262,7 @@ export default function Home() {
         </Section>
       ) : null}
 
-      <Section id="education" index="06" title="Education">
+      <Section id="education" index="06" title="Education and certification">
         <ul className="[&>li:first-child]:pt-0">
           {education.map((item) => (
             <li
@@ -264,6 +272,23 @@ export default function Home() {
               <div>
                 <h3 className="t-heading">{item.program}</h3>
                 <p className="mt-1 text-ink-2">{item.institution}</p>
+              </div>
+              <p className="t-meta">{item.period}</p>
+            </li>
+          ))}
+          {certifications.map((item) => (
+            <li
+              key={item.name}
+              className="grid gap-x-6 gap-y-1 border-b border-line py-5 sm:grid-cols-[1fr_auto] sm:items-baseline"
+            >
+              <div>
+                <h3 className="t-heading">{item.name}</h3>
+                <p className="mt-1 text-ink-2">
+                  {item.issuer} ·{" "}
+                  <a href={item.url} className="link">
+                    Verify on Credly
+                  </a>
+                </p>
               </div>
               <p className="t-meta">{item.period}</p>
             </li>
